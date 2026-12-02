@@ -2,13 +2,13 @@
   "career_totals": [
     {
       "name": "Jaron Ahmann",
-      "wins": 79,
+      "wins": 80,
       "losses": 62,
-      "pointsFor": 16325.62,
-      "pointsAgainst": 15710.6,
-      "avgPointsFor": 115.78,
-      "avgPointsAgainst": 111.42,
-      "winningPercentage": 56.03,
+      "pointsFor": 16459.62,
+      "pointsAgainst": 15826.6,
+      "avgPointsFor": 115.91,
+      "avgPointsAgainst": 111.45,
+      "winningPercentage": 56.34,
       "seasons": [
         {
           "year": 2016,
@@ -82,10 +82,10 @@
         },
         {
           "year": 2026,
-          "wins": 6,
+          "wins": 7,
           "losses": 5,
-          "pointsFor": 1406,
-          "pointsAgainst": 1333
+          "pointsFor": 1540,
+          "pointsAgainst": 1449
         }
       ],
       "highest_scores": [
@@ -142,10 +142,10 @@
           "week": 4
         }
       ],
-      "medianPoints": 117,
-      "stdDevPoints": 29.35,
+      "medianPoints": 117.42,
+      "stdDevPoints": 29.3,
       "current_streak": {
-        "type": "L",
+        "type": "W",
         "length": 1
       },
       "longest_win_streak": 8,
@@ -167,7 +167,7 @@
         "week": 9
       },
       "above_avg_record": {
-        "wins": 55,
+        "wins": 56,
         "losses": 13
       },
       "below_avg_record": {
@@ -202,12 +202,12 @@
     {
       "name": "Jackson Gannon",
       "wins": 66,
-      "losses": 75,
-      "pointsFor": 15470.0,
-      "pointsAgainst": 16132.42,
-      "avgPointsFor": 109.72,
-      "avgPointsAgainst": 114.41,
-      "winningPercentage": 46.81,
+      "losses": 76,
+      "pointsFor": 15531.0,
+      "pointsAgainst": 16277.42,
+      "avgPointsFor": 109.37,
+      "avgPointsAgainst": 114.63,
+      "winningPercentage": 46.48,
       "seasons": [
         {
           "year": 2016,
@@ -282,9 +282,9 @@
         {
           "year": 2026,
           "wins": 2,
-          "losses": 9,
-          "pointsFor": 932,
-          "pointsAgainst": 1360
+          "losses": 10,
+          "pointsFor": 993,
+          "pointsAgainst": 1505
         }
       ],
       "highest_scores": [
@@ -341,11 +341,11 @@
           "week": 11
         }
       ],
-      "medianPoints": 108.1,
-      "stdDevPoints": 29.99,
+      "medianPoints": 107.79,
+      "stdDevPoints": 30.15,
       "current_streak": {
         "type": "L",
-        "length": 3
+        "length": 4
       },
       "longest_win_streak": 8,
       "longest_win_streak_start": {
@@ -367,7 +367,7 @@
       },
       "above_avg_record": {
         "wins": 46,
-        "losses": 18
+        "losses": 19
       },
       "below_avg_record": {
         "wins": 20,
@@ -392,10 +392,10 @@
         "losses": 5
       },
       "worst_season_points": {
-        "year": 2026,
-        "pointsFor": 932,
-        "wins": 2,
-        "losses": 9
+        "year": 2016,
+        "pointsFor": 942,
+        "wins": 5,
+        "losses": 7
       }
     },
     {
@@ -537,12 +537,12 @@
     {
       "name": "Jacob Maxfield",
       "wins": 81,
-      "losses": 60,
-      "pointsFor": 15841.78,
-      "pointsAgainst": 15400.52,
+      "losses": 61,
+      "pointsFor": 15953.78,
+      "pointsAgainst": 15540.52,
       "avgPointsFor": 112.35,
-      "avgPointsAgainst": 109.22,
-      "winningPercentage": 57.45,
+      "avgPointsAgainst": 109.44,
+      "winningPercentage": 57.04,
       "seasons": [
         {
           "year": 2016,
@@ -617,9 +617,9 @@
         {
           "year": 2026,
           "wins": 7,
-          "losses": 4,
-          "pointsFor": 1385,
-          "pointsAgainst": 1251
+          "losses": 5,
+          "pointsFor": 1497,
+          "pointsAgainst": 1391
         }
       ],
       "highest_scores": [
@@ -676,10 +676,10 @@
           "week": 8
         }
       ],
-      "medianPoints": 111.06,
-      "stdDevPoints": 26.08,
+      "medianPoints": 111.31,
+      "stdDevPoints": 25.99,
       "current_streak": {
-        "type": "W",
+        "type": "L",
         "length": 1
       },
       "longest_win_streak": 8,
@@ -706,7 +706,7 @@
       },
       "below_avg_record": {
         "wins": 28,
-        "losses": 47
+        "losses": 48
       },
       "best_season_record": {
         "year": 2024,
@@ -735,13 +735,13 @@
     },
     {
       "name": "Austin Horan",
-      "wins": 85,
+      "wins": 86,
       "losses": 56,
-      "pointsFor": 16555.68,
-      "pointsAgainst": 15121.62,
-      "avgPointsFor": 117.42,
-      "avgPointsAgainst": 107.25,
-      "winningPercentage": 60.28,
+      "pointsFor": 16760.68,
+      "pointsAgainst": 15244.62,
+      "avgPointsFor": 118.03,
+      "avgPointsAgainst": 107.36,
+      "winningPercentage": 60.56,
       "seasons": [
         {
           "year": 2016,
@@ -815,13 +815,18 @@
         },
         {
           "year": 2026,
-          "wins": 11,
+          "wins": 12,
           "losses": 0,
-          "pointsFor": 1748,
-          "pointsAgainst": 1244
+          "pointsFor": 1953,
+          "pointsAgainst": 1367
         }
       ],
       "highest_scores": [
+        {
+          "score": 205.78,
+          "year": 2026,
+          "week": 12
+        },
         {
           "score": 197.54,
           "year": 2023,
@@ -841,11 +846,6 @@
           "score": 181.36,
           "year": 2026,
           "week": 10
-        },
-        {
-          "score": 179.14,
-          "year": 2024,
-          "week": 4
         }
       ],
       "lowest_scores": [
@@ -875,20 +875,20 @@
           "week": 1
         }
       ],
-      "medianPoints": 114.42,
-      "stdDevPoints": 30.45,
+      "medianPoints": 114.71,
+      "stdDevPoints": 31.24,
       "current_streak": {
         "type": "W",
-        "length": 16
+        "length": 17
       },
-      "longest_win_streak": 16,
+      "longest_win_streak": 17,
       "longest_win_streak_start": {
         "year": 2025,
         "week": 10
       },
       "longest_win_streak_end": {
         "year": 2026,
-        "week": 11
+        "week": 12
       },
       "longest_loss_streak": 8,
       "longest_loss_streak_start": {
@@ -900,7 +900,7 @@
         "week": 7
       },
       "above_avg_record": {
-        "wins": 58,
+        "wins": 59,
         "losses": 12
       },
       "below_avg_record": {
@@ -909,9 +909,9 @@
       },
       "best_season_record": {
         "year": 2026,
-        "wins": 11,
+        "wins": 12,
         "losses": 0,
-        "pointsFor": 1748
+        "pointsFor": 1953
       },
       "worst_season_record": {
         "year": 2021,
@@ -1105,13 +1105,13 @@
     },
     {
       "name": "Bo Kitrell",
-      "wins": 63,
+      "wins": 64,
       "losses": 78,
-      "pointsFor": 15085.78,
-      "pointsAgainst": 15954.26,
-      "avgPointsFor": 106.99,
-      "avgPointsAgainst": 113.15,
-      "winningPercentage": 44.68,
+      "pointsFor": 15245.78,
+      "pointsAgainst": 16100.26,
+      "avgPointsFor": 107.36,
+      "avgPointsAgainst": 113.38,
+      "winningPercentage": 45.07,
       "seasons": [
         {
           "year": 2016,
@@ -1185,10 +1185,10 @@
         },
         {
           "year": 2026,
-          "wins": 8,
+          "wins": 9,
           "losses": 3,
-          "pointsFor": 1380,
-          "pointsAgainst": 1311
+          "pointsFor": 1540,
+          "pointsAgainst": 1457
         }
       ],
       "highest_scores": [
@@ -1213,9 +1213,9 @@
           "week": 4
         },
         {
-          "score": 159.34,
-          "year": 2021,
-          "week": 5
+          "score": 160.24,
+          "year": 2026,
+          "week": 12
         }
       ],
       "lowest_scores": [
@@ -1245,11 +1245,11 @@
           "week": 3
         }
       ],
-      "medianPoints": 104,
-      "stdDevPoints": 26.43,
+      "medianPoints": 104.13,
+      "stdDevPoints": 26.71,
       "current_streak": {
         "type": "W",
-        "length": 1
+        "length": 2
       },
       "longest_win_streak": 6,
       "longest_win_streak_start": {
@@ -1274,7 +1274,7 @@
         "losses": 33
       },
       "below_avg_record": {
-        "wins": 18,
+        "wins": 19,
         "losses": 45
       },
       "best_season_record": {
@@ -1304,13 +1304,13 @@
     },
     {
       "name": "Dylan Bohlke",
-      "wins": 78,
+      "wins": 79,
       "losses": 63,
-      "pointsFor": 16986.0,
-      "pointsAgainst": 15758.6,
-      "avgPointsFor": 120.47,
-      "avgPointsAgainst": 111.76,
-      "winningPercentage": 55.32,
+      "pointsFor": 17131.0,
+      "pointsAgainst": 15819.6,
+      "avgPointsFor": 120.64,
+      "avgPointsAgainst": 111.41,
+      "winningPercentage": 55.63,
       "seasons": [
         {
           "year": 2016,
@@ -1384,10 +1384,10 @@
         },
         {
           "year": 2026,
-          "wins": 8,
+          "wins": 9,
           "losses": 3,
-          "pointsFor": 1778,
-          "pointsAgainst": 1353
+          "pointsFor": 1923,
+          "pointsAgainst": 1414
         }
       ],
       "highest_scores": [
@@ -1444,10 +1444,10 @@
           "week": 9
         }
       ],
-      "medianPoints": 116,
-      "stdDevPoints": 32.62,
+      "medianPoints": 116.5,
+      "stdDevPoints": 32.57,
       "current_streak": {
-        "type": "L",
+        "type": "W",
         "length": 1
       },
       "longest_win_streak": 14,
@@ -1473,7 +1473,7 @@
         "losses": 16
       },
       "below_avg_record": {
-        "wins": 25,
+        "wins": 26,
         "losses": 47
       },
       "best_season_record": {
@@ -1504,12 +1504,12 @@
     {
       "name": "Trevor Reimnitz",
       "wins": 44,
-      "losses": 85,
-      "pointsFor": 13149.64,
-      "pointsAgainst": 14963.5,
-      "avgPointsFor": 101.94,
-      "avgPointsAgainst": 116.0,
-      "winningPercentage": 34.11,
+      "losses": 86,
+      "pointsFor": 13196.64,
+      "pointsAgainst": 15088.5,
+      "avgPointsFor": 101.51,
+      "avgPointsAgainst": 116.07,
+      "winningPercentage": 33.85,
       "seasons": [
         {
           "year": 2016,
@@ -1577,9 +1577,9 @@
         {
           "year": 2026,
           "wins": 3,
-          "losses": 8,
-          "pointsFor": 1046,
-          "pointsAgainst": 1463
+          "losses": 9,
+          "pointsFor": 1093,
+          "pointsAgainst": 1588
         }
       ],
       "highest_scores": [
@@ -1626,21 +1626,21 @@
           "week": 3
         },
         {
+          "score": 47.4,
+          "year": 2026,
+          "week": 12
+        },
+        {
           "score": 50,
           "year": 2016,
           "week": 11
-        },
-        {
-          "score": 53,
-          "year": 2016,
-          "week": 8
         }
       ],
-      "medianPoints": 101.8,
-      "stdDevPoints": 26.88,
+      "medianPoints": 101.23,
+      "stdDevPoints": 27.2,
       "current_streak": {
         "type": "L",
-        "length": 3
+        "length": 4
       },
       "longest_win_streak": 4,
       "longest_win_streak_start": {
@@ -1662,7 +1662,7 @@
       },
       "above_avg_record": {
         "wins": 34,
-        "losses": 24
+        "losses": 25
       },
       "below_avg_record": {
         "wins": 10,
@@ -1960,13 +1960,13 @@
     },
     {
       "name": "Keaton Moss",
-      "wins": 69,
+      "wins": 70,
       "losses": 60,
-      "pointsFor": 15221.18,
-      "pointsAgainst": 14749.9,
-      "avgPointsFor": 117.99,
-      "avgPointsAgainst": 114.34,
-      "winningPercentage": 53.49,
+      "pointsFor": 15345.18,
+      "pointsAgainst": 14796.9,
+      "avgPointsFor": 118.04,
+      "avgPointsAgainst": 113.82,
+      "winningPercentage": 53.85,
       "seasons": [
         {
           "year": 2017,
@@ -2033,10 +2033,10 @@
         },
         {
           "year": 2026,
-          "wins": 6,
+          "wins": 7,
           "losses": 5,
-          "pointsFor": 1602,
-          "pointsAgainst": 1359
+          "pointsFor": 1726,
+          "pointsAgainst": 1406
         }
       ],
       "highest_scores": [
@@ -2093,11 +2093,11 @@
           "week": 6
         }
       ],
-      "medianPoints": 115.34,
-      "stdDevPoints": 30.78,
+      "medianPoints": 115.5,
+      "stdDevPoints": 30.66,
       "current_streak": {
         "type": "W",
-        "length": 2
+        "length": 3
       },
       "longest_win_streak": 6,
       "longest_win_streak_start": {
@@ -2122,7 +2122,7 @@
         "losses": 13
       },
       "below_avg_record": {
-        "wins": 27,
+        "wins": 28,
         "losses": 47
       },
       "best_season_record": {
@@ -2152,13 +2152,13 @@
     },
     {
       "name": "Erik Gustafson",
-      "wins": 50,
+      "wins": 51,
       "losses": 67,
-      "pointsFor": 13247.04,
-      "pointsAgainst": 13958.56,
-      "avgPointsFor": 113.22,
-      "avgPointsAgainst": 119.3,
-      "winningPercentage": 42.74,
+      "pointsFor": 13387.04,
+      "pointsAgainst": 14069.56,
+      "avgPointsFor": 113.45,
+      "avgPointsAgainst": 119.23,
+      "winningPercentage": 43.22,
       "seasons": [
         {
           "year": 2018,
@@ -2218,10 +2218,10 @@
         },
         {
           "year": 2026,
-          "wins": 5,
+          "wins": 6,
           "losses": 6,
-          "pointsFor": 1281,
-          "pointsAgainst": 1201
+          "pointsFor": 1421,
+          "pointsAgainst": 1312
         }
       ],
       "highest_scores": [
@@ -2278,11 +2278,11 @@
           "week": 2
         }
       ],
-      "medianPoints": 111.64,
-      "stdDevPoints": 24.33,
+      "medianPoints": 112.03,
+      "stdDevPoints": 24.35,
       "current_streak": {
         "type": "W",
-        "length": 3
+        "length": 4
       },
       "longest_win_streak": 5,
       "longest_win_streak_start": {
@@ -2303,7 +2303,7 @@
         "week": 11
       },
       "above_avg_record": {
-        "wins": 34,
+        "wins": 35,
         "losses": 15
       },
       "below_avg_record": {
@@ -2467,12 +2467,12 @@
     {
       "name": "Scott Ayers",
       "wins": 29,
-      "losses": 24,
-      "pointsFor": 7127.66,
-      "pointsAgainst": 6562.02,
-      "avgPointsFor": 134.48,
-      "avgPointsAgainst": 123.81,
-      "winningPercentage": 54.72,
+      "losses": 25,
+      "pointsFor": 7273.66,
+      "pointsAgainst": 6722.02,
+      "avgPointsFor": 134.7,
+      "avgPointsAgainst": 124.48,
+      "winningPercentage": 53.7,
       "seasons": [
         {
           "year": 2023,
@@ -2498,9 +2498,9 @@
         {
           "year": 2026,
           "wins": 6,
-          "losses": 5,
-          "pointsFor": 1484,
-          "pointsAgainst": 1354
+          "losses": 6,
+          "pointsFor": 1630,
+          "pointsAgainst": 1514
         }
       ],
       "highest_scores": [
@@ -2557,11 +2557,11 @@
           "week": 5
         }
       ],
-      "medianPoints": 134.12,
-      "stdDevPoints": 25.58,
+      "medianPoints": 135.9,
+      "stdDevPoints": 25.37,
       "current_streak": {
         "type": "L",
-        "length": 1
+        "length": 2
       },
       "longest_win_streak": 6,
       "longest_win_streak_start": {
@@ -2583,7 +2583,7 @@
       },
       "above_avg_record": {
         "wins": 19,
-        "losses": 4
+        "losses": 5
       },
       "below_avg_record": {
         "wins": 10,
@@ -2609,20 +2609,20 @@
       },
       "worst_season_points": {
         "year": 2026,
-        "pointsFor": 1484,
+        "pointsFor": 1630,
         "wins": 6,
-        "losses": 5
+        "losses": 6
       }
     },
     {
       "name": "Jason Hawkins",
       "wins": 14,
-      "losses": 25,
-      "pointsFor": 4179,
-      "pointsAgainst": 4765,
-      "avgPointsFor": 107.15,
-      "avgPointsAgainst": 122.18,
-      "winningPercentage": 35.9,
+      "losses": 26,
+      "pointsFor": 4303,
+      "pointsAgainst": 4970,
+      "avgPointsFor": 107.58,
+      "avgPointsAgainst": 124.25,
+      "winningPercentage": 35.0,
       "seasons": [
         {
           "year": 2024,
@@ -2641,9 +2641,9 @@
         {
           "year": 2026,
           "wins": 1,
-          "losses": 10,
-          "pointsFor": 932,
-          "pointsAgainst": 1309
+          "losses": 11,
+          "pointsFor": 1056,
+          "pointsAgainst": 1514
         }
       ],
       "highest_scores": [
@@ -2700,11 +2700,11 @@
           "week": 11
         }
       ],
-      "medianPoints": 100.06,
-      "stdDevPoints": 38.25,
+      "medianPoints": 102.46,
+      "stdDevPoints": 37.82,
       "current_streak": {
         "type": "L",
-        "length": 6
+        "length": 7
       },
       "longest_win_streak": 7,
       "longest_win_streak_start": {
@@ -2726,7 +2726,7 @@
       },
       "above_avg_record": {
         "wins": 10,
-        "losses": 9
+        "losses": 10
       },
       "below_avg_record": {
         "wins": 4,
@@ -2741,8 +2741,8 @@
       "worst_season_record": {
         "year": 2026,
         "wins": 1,
-        "losses": 10,
-        "pointsFor": 932
+        "losses": 11,
+        "pointsFor": 1056
       },
       "best_season_points": {
         "year": 2024,
@@ -2752,20 +2752,20 @@
       },
       "worst_season_points": {
         "year": 2026,
-        "pointsFor": 932,
+        "pointsFor": 1056,
         "wins": 1,
-        "losses": 10
+        "losses": 11
       }
     },
     {
       "name": "Bryant Holt",
       "wins": 18,
-      "losses": 21,
-      "pointsFor": 4733,
-      "pointsAgainst": 5004,
-      "avgPointsFor": 121.36,
-      "avgPointsAgainst": 128.31,
-      "winningPercentage": 46.15,
+      "losses": 22,
+      "pointsFor": 4850,
+      "pointsAgainst": 5139,
+      "avgPointsFor": 121.25,
+      "avgPointsAgainst": 128.47,
+      "winningPercentage": 45.0,
       "seasons": [
         {
           "year": 2024,
@@ -2784,9 +2784,9 @@
         {
           "year": 2026,
           "wins": 3,
-          "losses": 8,
-          "pointsFor": 1024,
-          "pointsAgainst": 1461
+          "losses": 9,
+          "pointsFor": 1141,
+          "pointsAgainst": 1596
         }
       ],
       "highest_scores": [
@@ -2843,10 +2843,10 @@
           "week": 10
         }
       ],
-      "medianPoints": 125.44,
-      "stdDevPoints": 32.85,
+      "medianPoints": 125.42,
+      "stdDevPoints": 32.43,
       "current_streak": {
-        "type": "W",
+        "type": "L",
         "length": 1
       },
       "longest_win_streak": 5,
@@ -2869,7 +2869,7 @@
       },
       "above_avg_record": {
         "wins": 11,
-        "losses": 7
+        "losses": 8
       },
       "below_avg_record": {
         "wins": 7,
@@ -2884,8 +2884,8 @@
       "worst_season_record": {
         "year": 2026,
         "wins": 3,
-        "losses": 8,
-        "pointsFor": 1024
+        "losses": 9,
+        "pointsFor": 1141
       },
       "best_season_points": {
         "year": 2024,
@@ -2895,9 +2895,9 @@
       },
       "worst_season_points": {
         "year": 2026,
-        "pointsFor": 1024,
+        "pointsFor": 1141,
         "wins": 3,
-        "losses": 8
+        "losses": 9
       }
     }
   ],
@@ -4096,10 +4096,10 @@
         ]
       },
       "Jason Hawkins": {
-        "wins": 3,
+        "wins": 4,
         "losses": 2,
-        "pointsFor": 596.16,
-        "pointsAgainst": 474.88,
+        "pointsFor": 801.94,
+        "pointsAgainst": 597.92,
         "games": [
           {
             "year": 2024,
@@ -4144,9 +4144,9 @@
           {
             "year": 2026,
             "week": 12,
-            "scoreFor": 0.0,
-            "scoreAgainst": 0.0,
-            "outcome": "T",
+            "scoreFor": 205.78,
+            "scoreAgainst": 123.04,
+            "outcome": "W",
             "platform": "Sleeper"
           }
         ]
@@ -5098,10 +5098,10 @@
         ]
       },
       "Jackson Gannon": {
-        "wins": 7,
+        "wins": 8,
         "losses": 10,
-        "pointsFor": 1959.48,
-        "pointsAgainst": 1882.82,
+        "pointsFor": 2104.44,
+        "pointsAgainst": 1944.48,
         "games": [
           {
             "year": 2016,
@@ -5242,9 +5242,9 @@
           {
             "year": 2026,
             "week": 12,
-            "scoreFor": 0.0,
-            "scoreAgainst": 0.0,
-            "outcome": "T",
+            "scoreFor": 144.96,
+            "scoreAgainst": 61.66,
+            "outcome": "W",
             "platform": "Sleeper"
           }
         ]
@@ -5469,9 +5469,9 @@
     "Jackson Gannon": {
       "Dylan Bohlke": {
         "wins": 10,
-        "losses": 7,
-        "pointsFor": 1882.82,
-        "pointsAgainst": 1959.48,
+        "losses": 8,
+        "pointsFor": 1944.48,
+        "pointsAgainst": 2104.44,
         "games": [
           {
             "year": 2016,
@@ -5612,9 +5612,9 @@
           {
             "year": 2026,
             "week": 12,
-            "scoreFor": 0.0,
-            "scoreAgainst": 0.0,
-            "outcome": "T",
+            "scoreFor": 61.66,
+            "scoreAgainst": 144.96,
+            "outcome": "L",
             "platform": "Sleeper"
           }
         ]
@@ -7487,9 +7487,9 @@
       },
       "Erik Gustafson": {
         "wins": 10,
-        "losses": 4,
-        "pointsFor": 1673.56,
-        "pointsAgainst": 1466.76,
+        "losses": 5,
+        "pointsFor": 1785.42,
+        "pointsAgainst": 1606.84,
         "games": [
           {
             "year": 2018,
@@ -7606,9 +7606,9 @@
           {
             "year": 2026,
             "week": 12,
-            "scoreFor": 0.0,
-            "scoreAgainst": 0.0,
-            "outcome": "T",
+            "scoreFor": 111.86,
+            "scoreAgainst": 140.08,
+            "outcome": "L",
             "platform": "Sleeper"
           }
         ]
@@ -9994,10 +9994,10 @@
         ]
       },
       "Scott Ayers": {
-        "wins": 0,
+        "wins": 1,
         "losses": 6,
-        "pointsFor": 580.76,
-        "pointsAgainst": 864.08,
+        "pointsFor": 741.0,
+        "pointsAgainst": 1010.2,
         "games": [
           {
             "year": 2023,
@@ -10050,9 +10050,9 @@
           {
             "year": 2026,
             "week": 12,
-            "scoreFor": 0.0,
-            "scoreAgainst": 0.0,
-            "outcome": "T",
+            "scoreFor": 160.24,
+            "scoreAgainst": 146.12,
+            "outcome": "W",
             "platform": "Sleeper"
           }
         ]
@@ -11582,10 +11582,10 @@
         ]
       },
       "Bryant Holt": {
-        "wins": 3,
+        "wins": 4,
         "losses": 2,
-        "pointsFor": 694.38,
-        "pointsAgainst": 650.14,
+        "pointsFor": 829.02,
+        "pointsAgainst": 766.4,
         "games": [
           {
             "year": 2024,
@@ -11630,9 +11630,9 @@
           {
             "year": 2026,
             "week": 12,
-            "scoreFor": 0.0,
-            "scoreAgainst": 0.0,
-            "outcome": "T",
+            "scoreFor": 134.64,
+            "scoreAgainst": 116.26,
+            "outcome": "W",
             "platform": "Sleeper"
           }
         ]
@@ -12483,9 +12483,9 @@
       },
       "Keaton Moss": {
         "wins": 5,
-        "losses": 9,
-        "pointsFor": 1486.54,
-        "pointsAgainst": 1789.92,
+        "losses": 10,
+        "pointsFor": 1533.94,
+        "pointsAgainst": 1914.1,
         "games": [
           {
             "year": 2018,
@@ -12602,9 +12602,9 @@
           {
             "year": 2026,
             "week": 12,
-            "scoreFor": 0.0,
-            "scoreAgainst": 0.0,
-            "outcome": "T",
+            "scoreFor": 47.4,
+            "scoreAgainst": 124.18,
+            "outcome": "L",
             "platform": "Sleeper"
           }
         ]
@@ -13020,10 +13020,10 @@
     },
     "Keaton Moss": {
       "Trevor Reimnitz": {
-        "wins": 9,
+        "wins": 10,
         "losses": 5,
-        "pointsFor": 1789.92,
-        "pointsAgainst": 1486.54,
+        "pointsFor": 1914.1,
+        "pointsAgainst": 1533.94,
         "games": [
           {
             "year": 2018,
@@ -13140,9 +13140,9 @@
           {
             "year": 2026,
             "week": 12,
-            "scoreFor": 0.0,
-            "scoreAgainst": 0.0,
-            "outcome": "T",
+            "scoreFor": 124.18,
+            "scoreAgainst": 47.4,
+            "outcome": "W",
             "platform": "Sleeper"
           }
         ]
@@ -14962,10 +14962,10 @@
         ]
       },
       "Jacob Maxfield": {
-        "wins": 4,
+        "wins": 5,
         "losses": 10,
-        "pointsFor": 1466.76,
-        "pointsAgainst": 1673.56,
+        "pointsFor": 1606.84,
+        "pointsAgainst": 1785.42,
         "games": [
           {
             "year": 2018,
@@ -15082,9 +15082,9 @@
           {
             "year": 2026,
             "week": 12,
-            "scoreFor": 0.0,
-            "scoreAgainst": 0.0,
-            "outcome": "T",
+            "scoreFor": 140.08,
+            "scoreAgainst": 111.86,
+            "outcome": "W",
             "platform": "Sleeper"
           }
         ]
@@ -16045,9 +16045,9 @@
       },
       "Bo Kitrell": {
         "wins": 6,
-        "losses": 0,
-        "pointsFor": 864.08,
-        "pointsAgainst": 580.76,
+        "losses": 1,
+        "pointsFor": 1010.2,
+        "pointsAgainst": 741.0,
         "games": [
           {
             "year": 2023,
@@ -16100,9 +16100,9 @@
           {
             "year": 2026,
             "week": 12,
-            "scoreFor": 0.0,
-            "scoreAgainst": 0.0,
-            "outcome": "T",
+            "scoreFor": 146.12,
+            "scoreAgainst": 160.24,
+            "outcome": "L",
             "platform": "Sleeper"
           }
         ]
@@ -16319,9 +16319,9 @@
       },
       "Jaron Ahmann": {
         "wins": 2,
-        "losses": 3,
-        "pointsFor": 650.14,
-        "pointsAgainst": 694.38,
+        "losses": 4,
+        "pointsFor": 766.4,
+        "pointsAgainst": 829.02,
         "games": [
           {
             "year": 2024,
@@ -16366,9 +16366,9 @@
           {
             "year": 2026,
             "week": 12,
-            "scoreFor": 0.0,
-            "scoreAgainst": 0.0,
-            "outcome": "T",
+            "scoreFor": 116.26,
+            "scoreAgainst": 134.64,
+            "outcome": "L",
             "platform": "Sleeper"
           }
         ]
@@ -16689,9 +16689,9 @@
     "Jason Hawkins": {
       "Austin Horan": {
         "wins": 2,
-        "losses": 3,
-        "pointsFor": 474.88,
-        "pointsAgainst": 596.16,
+        "losses": 4,
+        "pointsFor": 597.92,
+        "pointsAgainst": 801.94,
         "games": [
           {
             "year": 2024,
@@ -16736,9 +16736,9 @@
           {
             "year": 2026,
             "week": 12,
-            "scoreFor": 0.0,
-            "scoreAgainst": 0.0,
-            "outcome": "T",
+            "scoreFor": 123.04,
+            "scoreAgainst": 205.78,
+            "outcome": "L",
             "platform": "Sleeper"
           }
         ]
@@ -17813,157 +17813,157 @@
   "power_rankings_current_year": [
     {
       "name": "Austin Horan",
-      "powerRankingScore": 6992.0,
-      "wins": 11,
+      "powerRankingScore": 7812.0,
+      "wins": 12,
       "losses": 0,
       "ties": 0,
-      "pointsFor": 1748.0,
+      "pointsFor": 1953.0,
       "winningPercentage": 100.0,
-      "weeksAboveMedian": 11,
-      "weeksPlayed": 11,
+      "weeksAboveMedian": 12,
+      "weeksPlayed": 12,
       "medianWeekWinPercentage": 100.0,
       "year": 2026
     },
     {
       "name": "Dylan Bohlke",
-      "powerRankingScore": 6465.45,
-      "wins": 8,
+      "powerRankingScore": 7051.0,
+      "wins": 9,
       "losses": 3,
       "ties": 0,
-      "pointsFor": 1778.0,
-      "winningPercentage": 72.73,
-      "weeksAboveMedian": 10,
-      "weeksPlayed": 11,
-      "medianWeekWinPercentage": 90.91,
+      "pointsFor": 1923.0,
+      "winningPercentage": 75.0,
+      "weeksAboveMedian": 11,
+      "weeksPlayed": 12,
+      "medianWeekWinPercentage": 91.67,
       "year": 2026
     },
     {
       "name": "Keaton Moss",
-      "powerRankingScore": 5242.91,
-      "wins": 6,
+      "powerRankingScore": 5609.5,
+      "wins": 7,
       "losses": 5,
       "ties": 0,
-      "pointsFor": 1602.0,
-      "winningPercentage": 54.55,
+      "pointsFor": 1726.0,
+      "winningPercentage": 58.33,
       "weeksAboveMedian": 8,
-      "weeksPlayed": 11,
-      "medianWeekWinPercentage": 72.73,
+      "weeksPlayed": 12,
+      "medianWeekWinPercentage": 66.67,
       "year": 2026
     },
     {
       "name": "Scott Ayers",
-      "powerRankingScore": 4856.73,
+      "powerRankingScore": 5297.5,
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "pointsFor": 1484.0,
-      "winningPercentage": 54.55,
-      "weeksAboveMedian": 8,
-      "weeksPlayed": 11,
-      "medianWeekWinPercentage": 72.73,
-      "year": 2026
-    },
-    {
-      "name": "Jacob Maxfield",
-      "powerRankingScore": 4532.73,
-      "wins": 7,
-      "losses": 4,
-      "ties": 0,
-      "pointsFor": 1385.0,
-      "winningPercentage": 63.64,
-      "weeksAboveMedian": 7,
-      "weeksPlayed": 11,
-      "medianWeekWinPercentage": 63.64,
+      "pointsFor": 1630.0,
+      "winningPercentage": 50.0,
+      "weeksAboveMedian": 9,
+      "weeksPlayed": 12,
+      "medianWeekWinPercentage": 75.0,
       "year": 2026
     },
     {
       "name": "Bo Kitrell",
-      "powerRankingScore": 4516.36,
-      "wins": 8,
+      "powerRankingScore": 5133.33,
+      "wins": 9,
       "losses": 3,
       "ties": 0,
-      "pointsFor": 1380.0,
-      "winningPercentage": 72.73,
-      "weeksAboveMedian": 6,
-      "weeksPlayed": 11,
-      "medianWeekWinPercentage": 54.55,
+      "pointsFor": 1540.0,
+      "winningPercentage": 75.0,
+      "weeksAboveMedian": 7,
+      "weeksPlayed": 12,
+      "medianWeekWinPercentage": 58.33,
       "year": 2026
     },
     {
       "name": "Jaron Ahmann",
-      "powerRankingScore": 4473.64,
-      "wins": 6,
+      "powerRankingScore": 5005.0,
+      "wins": 7,
       "losses": 5,
       "ties": 0,
-      "pointsFor": 1406.0,
-      "winningPercentage": 54.55,
+      "pointsFor": 1540.0,
+      "winningPercentage": 58.33,
+      "weeksAboveMedian": 8,
+      "weeksPlayed": 12,
+      "medianWeekWinPercentage": 66.67,
+      "year": 2026
+    },
+    {
+      "name": "Jacob Maxfield",
+      "powerRankingScore": 4740.5,
+      "wins": 7,
+      "losses": 5,
+      "ties": 0,
+      "pointsFor": 1497.0,
+      "winningPercentage": 58.33,
       "weeksAboveMedian": 7,
-      "weeksPlayed": 11,
-      "medianWeekWinPercentage": 63.64,
+      "weeksPlayed": 12,
+      "medianWeekWinPercentage": 58.33,
       "year": 2026
     },
     {
       "name": "Erik Gustafson",
-      "powerRankingScore": 3610.09,
-      "wins": 5,
+      "powerRankingScore": 4144.58,
+      "wins": 6,
       "losses": 6,
       "ties": 0,
-      "pointsFor": 1281.0,
-      "winningPercentage": 45.45,
-      "weeksAboveMedian": 4,
-      "weeksPlayed": 11,
-      "medianWeekWinPercentage": 36.36,
-      "year": 2026
-    },
-    {
-      "name": "Trevor Reimnitz",
-      "powerRankingScore": 2567.45,
-      "wins": 3,
-      "losses": 8,
-      "ties": 0,
-      "pointsFor": 1046.0,
-      "winningPercentage": 27.27,
-      "weeksAboveMedian": 2,
-      "weeksPlayed": 11,
-      "medianWeekWinPercentage": 18.18,
+      "pointsFor": 1421.0,
+      "winningPercentage": 50.0,
+      "weeksAboveMedian": 5,
+      "weeksPlayed": 12,
+      "medianWeekWinPercentage": 41.67,
       "year": 2026
     },
     {
       "name": "Bryant Holt",
-      "powerRankingScore": 2513.45,
+      "powerRankingScore": 2757.42,
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
-      "pointsFor": 1024.0,
-      "winningPercentage": 27.27,
+      "pointsFor": 1141.0,
+      "winningPercentage": 25.0,
       "weeksAboveMedian": 2,
-      "weeksPlayed": 11,
-      "medianWeekWinPercentage": 18.18,
+      "weeksPlayed": 12,
+      "medianWeekWinPercentage": 16.67,
+      "year": 2026
+    },
+    {
+      "name": "Trevor Reimnitz",
+      "powerRankingScore": 2641.42,
+      "wins": 3,
+      "losses": 9,
+      "ties": 0,
+      "pointsFor": 1093.0,
+      "winningPercentage": 25.0,
+      "weeksAboveMedian": 2,
+      "weeksPlayed": 12,
+      "medianWeekWinPercentage": 16.67,
       "year": 2026
     },
     {
       "name": "Jackson Gannon",
-      "powerRankingScore": 2118.18,
+      "powerRankingScore": 2234.25,
       "wins": 2,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
-      "pointsFor": 932.0,
-      "winningPercentage": 18.18,
+      "pointsFor": 993.0,
+      "winningPercentage": 16.67,
       "weeksAboveMedian": 1,
-      "weeksPlayed": 11,
-      "medianWeekWinPercentage": 9.09,
+      "weeksPlayed": 12,
+      "medianWeekWinPercentage": 8.33,
       "year": 2026
     },
     {
       "name": "Jason Hawkins",
-      "powerRankingScore": 1948.73,
+      "powerRankingScore": 2200.0,
       "wins": 1,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
-      "pointsFor": 932.0,
-      "winningPercentage": 9.09,
+      "pointsFor": 1056.0,
+      "winningPercentage": 8.33,
       "weeksAboveMedian": 0,
-      "weeksPlayed": 11,
+      "weeksPlayed": 12,
       "medianWeekWinPercentage": 0.0,
       "year": 2026
     }
@@ -17971,124 +17971,124 @@
   "schedule_comparison_current_year": {
     "Austin Horan": {
       "Austin Horan": {
-        "wins": 11,
+        "wins": 12,
         "losses": 0,
         "ties": 0
       },
       "Bo Kitrell": {
-        "wins": 9,
+        "wins": 10,
         "losses": 2,
         "ties": 0
       },
       "Bryant Holt": {
-        "wins": 9,
+        "wins": 10,
         "losses": 2,
         "ties": 0
       },
       "Dylan Bohlke": {
-        "wins": 11,
+        "wins": 12,
         "losses": 0,
         "ties": 0
       },
       "Erik Gustafson": {
-        "wins": 11,
+        "wins": 12,
         "losses": 0,
         "ties": 0
       },
       "Jackson Gannon": {
-        "wins": 9,
+        "wins": 10,
         "losses": 2,
         "ties": 0
       },
       "Jacob Maxfield": {
-        "wins": 11,
+        "wins": 12,
         "losses": 0,
         "ties": 0
       },
       "Jaron Ahmann": {
-        "wins": 9,
+        "wins": 10,
         "losses": 2,
         "ties": 0
       },
       "Jason Hawkins": {
-        "wins": 9,
+        "wins": 10,
         "losses": 2,
         "ties": 0
       },
       "Keaton Moss": {
-        "wins": 10,
+        "wins": 11,
         "losses": 1,
         "ties": 0
       },
       "Scott Ayers": {
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 0
       },
       "Trevor Reimnitz": {
-        "wins": 9,
+        "wins": 10,
         "losses": 2,
         "ties": 0
       }
     },
     "Bo Kitrell": {
       "Austin Horan": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 0
       },
       "Bo Kitrell": {
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 0
       },
       "Bryant Holt": {
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 0
       },
       "Dylan Bohlke": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 0
       },
       "Erik Gustafson": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "ties": 0
       },
       "Jackson Gannon": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "ties": 0
       },
       "Jacob Maxfield": {
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 0
       },
       "Jaron Ahmann": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "ties": 0
       },
       "Jason Hawkins": {
         "wins": 7,
-        "losses": 4,
+        "losses": 5,
         "ties": 0
       },
       "Keaton Moss": {
-        "wins": 4,
+        "wins": 5,
         "losses": 7,
         "ties": 0
       },
       "Scott Ayers": {
-        "wins": 4,
+        "wins": 5,
         "losses": 7,
         "ties": 0
       },
       "Trevor Reimnitz": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 0
       }
@@ -18096,185 +18096,185 @@
     "Bryant Holt": {
       "Austin Horan": {
         "wins": 3,
-        "losses": 8,
+        "losses": 9,
         "ties": 0
       },
       "Bo Kitrell": {
         "wins": 2,
-        "losses": 9,
+        "losses": 10,
         "ties": 0
       },
       "Bryant Holt": {
         "wins": 3,
-        "losses": 8,
+        "losses": 9,
         "ties": 0
       },
       "Dylan Bohlke": {
-        "wins": 2,
+        "wins": 3,
         "losses": 9,
         "ties": 0
       },
       "Erik Gustafson": {
-        "wins": 3,
+        "wins": 4,
         "losses": 8,
         "ties": 0
       },
       "Jackson Gannon": {
         "wins": 4,
-        "losses": 7,
+        "losses": 8,
         "ties": 0
       },
       "Jacob Maxfield": {
         "wins": 4,
-        "losses": 7,
+        "losses": 8,
         "ties": 0
       },
       "Jaron Ahmann": {
         "wins": 4,
-        "losses": 7,
+        "losses": 8,
         "ties": 0
       },
       "Jason Hawkins": {
         "wins": 2,
-        "losses": 9,
+        "losses": 10,
         "ties": 0
       },
       "Keaton Moss": {
-        "wins": 2,
+        "wins": 3,
         "losses": 9,
         "ties": 0
       },
       "Scott Ayers": {
         "wins": 3,
-        "losses": 8,
+        "losses": 9,
         "ties": 0
       },
       "Trevor Reimnitz": {
         "wins": 3,
-        "losses": 8,
+        "losses": 9,
         "ties": 0
       }
     },
     "Dylan Bohlke": {
       "Austin Horan": {
-        "wins": 9,
+        "wins": 10,
         "losses": 2,
         "ties": 0
       },
       "Bo Kitrell": {
         "wins": 8,
-        "losses": 3,
+        "losses": 4,
         "ties": 0
       },
       "Bryant Holt": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "ties": 0
       },
       "Dylan Bohlke": {
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 0
       },
       "Erik Gustafson": {
-        "wins": 9,
+        "wins": 10,
         "losses": 2,
         "ties": 0
       },
       "Jackson Gannon": {
-        "wins": 10,
+        "wins": 11,
         "losses": 1,
         "ties": 0
       },
       "Jacob Maxfield": {
-        "wins": 11,
+        "wins": 12,
         "losses": 0,
         "ties": 0
       },
       "Jaron Ahmann": {
-        "wins": 9,
+        "wins": 10,
         "losses": 2,
         "ties": 0
       },
       "Jason Hawkins": {
         "wins": 10,
-        "losses": 1,
+        "losses": 2,
         "ties": 0
       },
       "Keaton Moss": {
-        "wins": 9,
+        "wins": 10,
         "losses": 2,
         "ties": 0
       },
       "Scott Ayers": {
         "wins": 8,
-        "losses": 3,
+        "losses": 4,
         "ties": 0
       },
       "Trevor Reimnitz": {
-        "wins": 10,
+        "wins": 11,
         "losses": 1,
         "ties": 0
       }
     },
     "Erik Gustafson": {
       "Austin Horan": {
-        "wins": 4,
+        "wins": 5,
         "losses": 7,
         "ties": 0
       },
       "Bo Kitrell": {
         "wins": 4,
-        "losses": 7,
+        "losses": 8,
         "ties": 0
       },
       "Bryant Holt": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 0
       },
       "Dylan Bohlke": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 0
       },
       "Erik Gustafson": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 0
       },
       "Jackson Gannon": {
         "wins": 4,
-        "losses": 7,
+        "losses": 8,
         "ties": 0
       },
       "Jacob Maxfield": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 0
       },
       "Jaron Ahmann": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 0
       },
       "Jason Hawkins": {
         "wins": 6,
-        "losses": 5,
+        "losses": 6,
         "ties": 0
       },
       "Keaton Moss": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 0
       },
       "Scott Ayers": {
         "wins": 4,
-        "losses": 7,
+        "losses": 8,
         "ties": 0
       },
       "Trevor Reimnitz": {
-        "wins": 4,
+        "wins": 5,
         "losses": 7,
         "ties": 0
       }
@@ -18282,185 +18282,185 @@
     "Jackson Gannon": {
       "Austin Horan": {
         "wins": 2,
-        "losses": 9,
+        "losses": 10,
         "ties": 0
       },
       "Bo Kitrell": {
         "wins": 4,
-        "losses": 7,
+        "losses": 8,
         "ties": 0
       },
       "Bryant Holt": {
         "wins": 3,
-        "losses": 8,
+        "losses": 9,
         "ties": 0
       },
       "Dylan Bohlke": {
         "wins": 2,
-        "losses": 9,
+        "losses": 10,
         "ties": 0
       },
       "Erik Gustafson": {
         "wins": 1,
-        "losses": 10,
+        "losses": 11,
         "ties": 0
       },
       "Jackson Gannon": {
         "wins": 2,
-        "losses": 9,
+        "losses": 10,
         "ties": 0
       },
       "Jacob Maxfield": {
         "wins": 4,
-        "losses": 7,
+        "losses": 8,
         "ties": 0
       },
       "Jaron Ahmann": {
         "wins": 1,
-        "losses": 10,
+        "losses": 11,
         "ties": 0
       },
       "Jason Hawkins": {
         "wins": 3,
-        "losses": 8,
+        "losses": 9,
         "ties": 0
       },
       "Keaton Moss": {
-        "wins": 2,
+        "wins": 3,
         "losses": 9,
         "ties": 0
       },
       "Scott Ayers": {
         "wins": 1,
-        "losses": 10,
+        "losses": 11,
         "ties": 0
       },
       "Trevor Reimnitz": {
         "wins": 1,
-        "losses": 10,
+        "losses": 11,
         "ties": 0
       }
     },
     "Jacob Maxfield": {
       "Austin Horan": {
         "wins": 6,
-        "losses": 5,
+        "losses": 6,
         "ties": 0
       },
       "Bo Kitrell": {
         "wins": 8,
-        "losses": 3,
+        "losses": 4,
         "ties": 0
       },
       "Bryant Holt": {
         "wins": 6,
-        "losses": 5,
+        "losses": 6,
         "ties": 0
       },
       "Dylan Bohlke": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 0
       },
       "Erik Gustafson": {
         "wins": 7,
-        "losses": 4,
+        "losses": 5,
         "ties": 0
       },
       "Jackson Gannon": {
         "wins": 7,
-        "losses": 4,
+        "losses": 5,
         "ties": 0
       },
       "Jacob Maxfield": {
         "wins": 7,
-        "losses": 4,
+        "losses": 5,
         "ties": 0
       },
       "Jaron Ahmann": {
         "wins": 5,
-        "losses": 6,
+        "losses": 7,
         "ties": 0
       },
       "Jason Hawkins": {
         "wins": 6,
-        "losses": 5,
+        "losses": 6,
         "ties": 0
       },
       "Keaton Moss": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 0
       },
       "Scott Ayers": {
         "wins": 5,
-        "losses": 6,
+        "losses": 7,
         "ties": 0
       },
       "Trevor Reimnitz": {
         "wins": 5,
-        "losses": 6,
+        "losses": 7,
         "ties": 0
       }
     },
     "Jaron Ahmann": {
       "Austin Horan": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 0
       },
       "Bo Kitrell": {
         "wins": 6,
-        "losses": 5,
+        "losses": 6,
         "ties": 0
       },
       "Bryant Holt": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 0
       },
       "Dylan Bohlke": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 0
       },
       "Erik Gustafson": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "ties": 0
       },
       "Jackson Gannon": {
         "wins": 6,
-        "losses": 5,
+        "losses": 6,
         "ties": 0
       },
       "Jacob Maxfield": {
         "wins": 9,
-        "losses": 2,
+        "losses": 3,
         "ties": 0
       },
       "Jaron Ahmann": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 0
       },
       "Jason Hawkins": {
         "wins": 7,
-        "losses": 4,
+        "losses": 5,
         "ties": 0
       },
       "Keaton Moss": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 0
       },
       "Scott Ayers": {
         "wins": 6,
-        "losses": 5,
+        "losses": 6,
         "ties": 0
       },
       "Trevor Reimnitz": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 0
       }
@@ -18468,185 +18468,185 @@
     "Jason Hawkins": {
       "Austin Horan": {
         "wins": 2,
-        "losses": 9,
+        "losses": 10,
         "ties": 0
       },
       "Bo Kitrell": {
         "wins": 1,
-        "losses": 10,
+        "losses": 11,
         "ties": 0
       },
       "Bryant Holt": {
         "wins": 1,
-        "losses": 10,
+        "losses": 11,
         "ties": 0
       },
       "Dylan Bohlke": {
-        "wins": 0,
+        "wins": 1,
         "losses": 11,
         "ties": 0
       },
       "Erik Gustafson": {
-        "wins": 2,
+        "wins": 3,
         "losses": 9,
         "ties": 0
       },
       "Jackson Gannon": {
         "wins": 1,
-        "losses": 10,
+        "losses": 11,
         "ties": 0
       },
       "Jacob Maxfield": {
         "wins": 3,
-        "losses": 8,
+        "losses": 9,
         "ties": 0
       },
       "Jaron Ahmann": {
-        "wins": 3,
+        "wins": 4,
         "losses": 8,
         "ties": 0
       },
       "Jason Hawkins": {
         "wins": 1,
-        "losses": 10,
+        "losses": 11,
         "ties": 0
       },
       "Keaton Moss": {
-        "wins": 2,
+        "wins": 3,
         "losses": 9,
         "ties": 0
       },
       "Scott Ayers": {
         "wins": 3,
-        "losses": 8,
+        "losses": 9,
         "ties": 0
       },
       "Trevor Reimnitz": {
         "wins": 0,
-        "losses": 11,
+        "losses": 12,
         "ties": 0
       }
     },
     "Keaton Moss": {
       "Austin Horan": {
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 0
       },
       "Bo Kitrell": {
         "wins": 9,
-        "losses": 2,
+        "losses": 3,
         "ties": 0
       },
       "Bryant Holt": {
         "wins": 6,
-        "losses": 5,
+        "losses": 6,
         "ties": 0
       },
       "Dylan Bohlke": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 0
       },
       "Erik Gustafson": {
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 0
       },
       "Jackson Gannon": {
         "wins": 8,
-        "losses": 3,
+        "losses": 4,
         "ties": 0
       },
       "Jacob Maxfield": {
         "wins": 8,
-        "losses": 3,
+        "losses": 4,
         "ties": 0
       },
       "Jaron Ahmann": {
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 0
       },
       "Jason Hawkins": {
         "wins": 10,
-        "losses": 1,
+        "losses": 2,
         "ties": 0
       },
       "Keaton Moss": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 0
       },
       "Scott Ayers": {
         "wins": 8,
-        "losses": 3,
+        "losses": 4,
         "ties": 0
       },
       "Trevor Reimnitz": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "ties": 0
       }
     },
     "Scott Ayers": {
       "Austin Horan": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "ties": 0
       },
       "Bo Kitrell": {
         "wins": 9,
-        "losses": 2,
+        "losses": 3,
         "ties": 0
       },
       "Bryant Holt": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 0
       },
       "Dylan Bohlke": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "ties": 0
       },
       "Erik Gustafson": {
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 0
       },
       "Jackson Gannon": {
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 0
       },
       "Jacob Maxfield": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 0
       },
       "Jaron Ahmann": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 0
       },
       "Jason Hawkins": {
         "wins": 10,
-        "losses": 1,
+        "losses": 2,
         "ties": 0
       },
       "Keaton Moss": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 0
       },
       "Scott Ayers": {
         "wins": 6,
-        "losses": 5,
+        "losses": 6,
         "ties": 0
       },
       "Trevor Reimnitz": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 0
       }
@@ -18654,62 +18654,62 @@
     "Trevor Reimnitz": {
       "Austin Horan": {
         "wins": 2,
-        "losses": 9,
+        "losses": 10,
         "ties": 0
       },
       "Bo Kitrell": {
         "wins": 4,
-        "losses": 7,
+        "losses": 8,
         "ties": 0
       },
       "Bryant Holt": {
         "wins": 3,
-        "losses": 8,
+        "losses": 9,
         "ties": 0
       },
       "Dylan Bohlke": {
         "wins": 1,
-        "losses": 10,
+        "losses": 11,
         "ties": 0
       },
       "Erik Gustafson": {
         "wins": 5,
-        "losses": 6,
+        "losses": 7,
         "ties": 0
       },
       "Jackson Gannon": {
         "wins": 2,
-        "losses": 9,
+        "losses": 10,
         "ties": 0
       },
       "Jacob Maxfield": {
         "wins": 3,
-        "losses": 8,
+        "losses": 9,
         "ties": 0
       },
       "Jaron Ahmann": {
         "wins": 3,
-        "losses": 8,
+        "losses": 9,
         "ties": 0
       },
       "Jason Hawkins": {
         "wins": 3,
-        "losses": 8,
+        "losses": 9,
         "ties": 0
       },
       "Keaton Moss": {
         "wins": 1,
-        "losses": 10,
+        "losses": 11,
         "ties": 0
       },
       "Scott Ayers": {
         "wins": 2,
-        "losses": 9,
+        "losses": 10,
         "ties": 0
       },
       "Trevor Reimnitz": {
         "wins": 3,
-        "losses": 8,
+        "losses": 9,
         "ties": 0
       }
     }
@@ -18760,10 +18760,14 @@
         "11": {
           "wins": 11,
           "losses": 0
+        },
+        "12": {
+          "wins": 11,
+          "losses": 0
         }
       },
       "total": {
-        "wins": 105,
+        "wins": 116,
         "losses": 16
       }
     },
@@ -18812,11 +18816,15 @@
         "11": {
           "wins": 5,
           "losses": 6
+        },
+        "12": {
+          "wins": 10,
+          "losses": 1
         }
       },
       "total": {
-        "wins": 69,
-        "losses": 52
+        "wins": 79,
+        "losses": 53
       }
     },
     "Bryant Holt": {
@@ -18864,11 +18872,15 @@
         "11": {
           "wins": 3,
           "losses": 8
+        },
+        "12": {
+          "wins": 3,
+          "losses": 8
         }
       },
       "total": {
-        "wins": 32,
-        "losses": 89
+        "wins": 35,
+        "losses": 97
       }
     },
     "Dylan Bohlke": {
@@ -18916,11 +18928,15 @@
         "11": {
           "wins": 7,
           "losses": 4
+        },
+        "12": {
+          "wins": 8,
+          "losses": 3
         }
       },
       "total": {
-        "wins": 100,
-        "losses": 21
+        "wins": 108,
+        "losses": 24
       }
     },
     "Erik Gustafson": {
@@ -18968,11 +18984,15 @@
         "11": {
           "wins": 10,
           "losses": 1
+        },
+        "12": {
+          "wins": 7,
+          "losses": 4
         }
       },
       "total": {
-        "wins": 53,
-        "losses": 68
+        "wins": 60,
+        "losses": 72
       }
     },
     "Jackson Gannon": {
@@ -19020,11 +19040,15 @@
         "11": {
           "wins": 2,
           "losses": 9
+        },
+        "12": {
+          "wins": 1,
+          "losses": 10
         }
       },
       "total": {
-        "wins": 24,
-        "losses": 97
+        "wins": 25,
+        "losses": 107
       }
     },
     "Jacob Maxfield": {
@@ -19072,11 +19096,15 @@
         "11": {
           "wins": 4,
           "losses": 7
+        },
+        "12": {
+          "wins": 2,
+          "losses": 9
         }
       },
       "total": {
-        "wins": 66,
-        "losses": 55
+        "wins": 68,
+        "losses": 64
       }
     },
     "Jaron Ahmann": {
@@ -19124,11 +19152,15 @@
         "11": {
           "wins": 8,
           "losses": 3
+        },
+        "12": {
+          "wins": 6,
+          "losses": 5
         }
       },
       "total": {
-        "wins": 68,
-        "losses": 53
+        "wins": 74,
+        "losses": 58
       }
     },
     "Jason Hawkins": {
@@ -19176,11 +19208,15 @@
         "11": {
           "wins": 0,
           "losses": 11
+        },
+        "12": {
+          "wins": 4,
+          "losses": 7
         }
       },
       "total": {
-        "wins": 18,
-        "losses": 103
+        "wins": 22,
+        "losses": 110
       }
     },
     "Keaton Moss": {
@@ -19228,11 +19264,15 @@
         "11": {
           "wins": 9,
           "losses": 2
+        },
+        "12": {
+          "wins": 5,
+          "losses": 6
         }
       },
       "total": {
-        "wins": 86,
-        "losses": 35
+        "wins": 91,
+        "losses": 41
       }
     },
     "Matt Smelser": {
@@ -19278,6 +19318,10 @@
           "losses": 0
         },
         "11": {
+          "wins": 0,
+          "losses": 0
+        },
+        "12": {
           "wins": 0,
           "losses": 0
         }
@@ -19332,6 +19376,10 @@
         "11": {
           "wins": 0,
           "losses": 0
+        },
+        "12": {
+          "wins": 0,
+          "losses": 0
         }
       },
       "total": {
@@ -19384,11 +19432,15 @@
         "11": {
           "wins": 6,
           "losses": 5
+        },
+        "12": {
+          "wins": 9,
+          "losses": 2
         }
       },
       "total": {
-        "wins": 76,
-        "losses": 45
+        "wins": 85,
+        "losses": 47
       }
     },
     "Tom Docter": {
@@ -19434,6 +19486,10 @@
           "losses": 0
         },
         "11": {
+          "wins": 0,
+          "losses": 0
+        },
+        "12": {
           "wins": 0,
           "losses": 0
         }
@@ -19488,11 +19544,15 @@
         "11": {
           "wins": 1,
           "losses": 10
+        },
+        "12": {
+          "wins": 0,
+          "losses": 11
         }
       },
       "total": {
         "wins": 29,
-        "losses": 92
+        "losses": 103
       }
     },
     "Zach Fleer": {
@@ -19538,6 +19598,10 @@
           "losses": 0
         },
         "11": {
+          "wins": 0,
+          "losses": 0
+        },
+        "12": {
           "wins": 0,
           "losses": 0
         }
@@ -19590,6 +19654,10 @@
           "losses": 0
         },
         "11": {
+          "wins": 0,
+          "losses": 0
+        },
+        "12": {
           "wins": 0,
           "losses": 0
         }
